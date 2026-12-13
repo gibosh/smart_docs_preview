@@ -263,11 +263,11 @@
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../map/index.html">The Map</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../map/index.html#map-modes">Map modes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../map/index.html#live-and-historic">Live and Historic</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../map/index.html#timeline">Timeline</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../map/index.html#map-layers">Map layers</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../map/index.html#map-tools">Map tools</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../map/index.html#filters-and-search">Filters and search</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../map/index.html#measuring">Measuring</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../map/index.html#filters">Filters</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../map/index.html#legend">Legend</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../map/index.html#weather">Weather</a></li>
 </ul>
@@ -291,6 +291,7 @@
 <li class="toctree-l2"><a class="reference internal" href="#exclusion-zones">Exclusion Zones</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#alert-zones">Alert zones</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#structures-and-floors">Structures and floors</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#site-editor">Site Editor</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#beacons">Beacons</a></li>
 </ul>
 </li>
@@ -354,11 +355,11 @@
         </div>
         <article role="main" id="furo-main-content">
           
-<p class="page-eyebrow"><span>Zones and Structures</span><span class="page-updated">Updated 24 Nov 2026</span></p>
+<p class="page-eyebrow"><span>Zones and Structures</span><span class="page-updated">Updated 14 Dec 2026</span></p>
 <section id="zones-and-structures">
 <h1>Zones and Structures<a class="headerlink" href="#zones-and-structures" title="Link to this heading">¶</a></h1>
 <p>Zones are areas you draw on the map. <strong>Workzones</strong> show where work happens, so SMART can measure time spent in each area and compare it with the schedule. <strong>Exclusion zones</strong> mark places people should stay out of and raise an alert when someone enters. <strong>Alert zones</strong> decide who is contacted when someone raises an SOS inside them. One zone can be all three at once, so you only draw each place once.</p>
-<p>This page also covers 3D <strong>structures</strong>, such as buildings and tanks, and the Bluetooth <strong>beacons</strong> that locate people indoors.</p>
+<p>This page also covers 3D <strong>structures</strong>, such as buildings and tanks, the <strong>Site Editor</strong> for their floors, and the Bluetooth <strong>beacons</strong> that locate people indoors.</p>
 <section id="workzones">
 <h2>Workzones<a class="headerlink" href="#workzones" title="Link to this heading">¶</a></h2>
 <p>Select <strong>Zones</strong> in the navigation panel to open the zone tables. The <strong>Work zones</strong>, <strong>Exclusion zones</strong> and <strong>Alert Zones</strong> tables sit side by side, with a search box above them. Selecting zones on the map limits the tables to those zones; select <strong>Clear</strong> in the banner to show them all again.</p>
@@ -375,7 +376,7 @@
 <section id="creating-workzones">
 <h3>Creating Workzones<a class="headerlink" href="#creating-workzones" title="Link to this heading">¶</a></h3>
 <ol class="arabic simple">
-<li><p>Select <strong>Map Tools</strong>, then <strong>Create Zone</strong>. Click and drag for a rectangle, or use the polygon button and click to place each corner.</p></li>
+<li><p>On the <strong>Zones</strong> screen, select <strong>Create Zone</strong>, then <strong>Draw rectangle</strong> or <strong>Draw polygon</strong>. For a rectangle, click and drag on the map. For a polygon, click to place each corner. <strong>Cancel Drawing</strong> stops without creating anything.</p></li>
 <li><p>When you finish the shape, choose <strong>Work Zone</strong> in the pop-up. (The same pop-up offers <strong>Exclusion Zone</strong> and <strong>Alert Zone</strong>.)</p></li>
 <li><p>In <strong>Create New Work Zone</strong>, enter a <strong>Name</strong> and choose a <strong>Type</strong>. Optionally choose a <strong>Parent Zone</strong> and add up to three links, for example to drawings or permits.</p></li>
 <li><p>Select <strong>Create</strong>.</p></li>
@@ -387,10 +388,14 @@
 </section>
 <section id="editing-workzones">
 <h3>Editing Workzones<a class="headerlink" href="#editing-workzones" title="Link to this heading">¶</a></h3>
-<p>Select the zone in the <strong>Work zones</strong> table and select <strong>Edit Zone</strong>, or use <strong>Edit details</strong> in the row’s menu. You can also select the zone on the map and choose <strong>Edit work zone</strong> in its pop-up.</p>
+<p>Select the zone in the <strong>Work zones</strong> table and select <strong>Edit Zone</strong>, or use <strong>Edit details</strong> in the row’s menu. You can also select the zone on the map and choose the edit button in its pop-up.</p>
 <p>In <strong>Edit Workzone</strong> you can change the name, add a <strong>Short Label</strong>, change the parent and type, update the links and set <strong>Time Phasing</strong>. Turn on <strong>Ignore from recording</strong> for places such as crib rooms and site offices, where time spent shouldn’t count towards recorded hours in Analytics. Changes to a zone’s name or shape show in every table where that zone appears.</p>
-<p>To change the shape, select <strong>Map Tools</strong>, then <strong>Edit Zone</strong>, then the zone. Drag a corner to move it, drag an edge to add a corner, and right-click a corner to remove it. A zone needs at least three sides. Select <strong>Save</strong> when you are done.</p>
-<p>To delete a zone, select it and select <strong>Delete Zone</strong>. If the zone is also an exclusion or alert zone, all of its uses are deleted together.</p>
+<p>To change the shape, select <strong>Edit Shape</strong> above the tables, then click the zone on the map. Drag a corner to move it, drag an edge to add a corner, and right-click a corner to remove it. A zone needs at least three sides. Select <strong>Save</strong> when you are done.</p>
+</section>
+<section id="archiving-and-restoring-zones">
+<h3>Archiving and restoring zones<a class="headerlink" href="#archiving-and-restoring-zones" title="Link to this heading">¶</a></h3>
+<p>To remove a zone, select it and select <strong>Archive Zone</strong>. Its history is kept, so past reports still include it. If the zone is also an exclusion or alert zone, all of its uses are archived together.</p>
+<p>SMART keeps a version each time a zone changes. Select a zone and select <strong>Version History</strong> to see each version’s name and boundary. <strong>Archived Zones</strong> lists the zones that have been archived; select <strong>Restore</strong> to bring one back. After restoring a zone, assign it to any alert rules it needs again.</p>
 </section>
 <section id="uploading-workzones">
 <h3>Uploading Workzones<a class="headerlink" href="#uploading-workzones" title="Link to this heading">¶</a></h3>
@@ -418,7 +423,7 @@
 <section id="workzone-types">
 <h3>Workzone Types<a class="headerlink" href="#workzone-types" title="Link to this heading">¶</a></h3>
 <p>Zone types group zones for the map, the tables and Analytics. To manage them, open the Main Menu, select <strong>Device Management</strong> under <strong>Project</strong>, then the <strong>Zone Types</strong> tab.</p>
-<p>Work, exclusion and alert types each have their own list. To add a type, enter its name, choose a <strong>Parent type</strong> if it is a more specific kind of an existing type, and select <strong>Add</strong>. You can rename types, change their parent within the same list, set the <strong>Colour</strong> of work types and choose whether each type is counted in Analytics (<strong>Include in analytics</strong>). A zone is counted if any of its types is included. Each type has its own setting, so excluding a parent type doesn’t exclude its children.</p>
+<p>Work, exclusion and alert types each have their own list. To add a type, enter its name, choose a <strong>Parent type</strong> if it is a more specific kind of an existing type, and select <strong>Add</strong>. You can archive types you no longer use, rename types, change their parent within the same list, set the <strong>Colour</strong> of work types and choose whether each type is counted in Analytics (<strong>Include in analytics</strong>). A zone is counted if any of its types is included. Each type has its own setting, so excluding a parent type doesn’t exclude its children.</p>
 <p>Types are separate from parent zones: a type says what kind of area a zone is, and a parent zone says which larger area it sits in.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
@@ -469,8 +474,8 @@
 </section>
 <section id="time-in-zones">
 <h3>Time in Zones<a class="headerlink" href="#time-in-zones" title="Link to this heading">¶</a></h3>
-<p>The <strong>Time in zones</strong> figures measure how long resources spent inside each zone. Where zones overlap, each zone gets the full time: ten minutes inside two overlapping zones counts as ten minutes for each, while the resource’s own total stays at ten minutes. Gaps in tracking data show as unavailable, not as time outside the zone.</p>
-<p>Schedule comparisons use a different calculation that gives time to the smallest zone a resource is in, so their figures can differ from Time in zones.</p>
+<p>The <strong>Time in zones</strong> figures in <a class="reference internal" href="../analytics/resource-analysis.html"><span class="std std-doc">Resource Analysis</span></a> measure how long resources spent inside each zone. Gaps in tracking data show as <strong>Hours not triangulated</strong>, not as time outside the zone.</p>
+<p>Where zones overlap, SMART gives the time to the deepest zone the resource is in: a work area inside a building inside a precinct counts as time in the work area. If two zones are at the same depth, the smaller zone gets the time.</p>
 </section>
 </section>
 <section id="exclusion-zones">
@@ -478,11 +483,11 @@
 <p>Exclusion zones mark high-risk, heritage or environmentally sensitive areas. When a tracked resource enters one while an alert rule is active, SMART raises a breach alert and contacts the people on the rule.</p>
 <section id="table">
 <h3>Table<a class="headerlink" href="#table" title="Link to this heading">¶</a></h3>
-<p>The <strong>Exclusion zones</strong> table lists each zone with its number of breaches, grouped by type. Expand a zone to see the resources that breached it, and select <strong>Go to breach</strong> to see a breach on the map. Use <strong>Assign to Alert Rule</strong> in a zone’s menu to add a rule without leaving the table.</p>
+<p>The <strong>Exclusion zones</strong> table lists each zone with its number of breaches, grouped by type. Expand a zone to see the resources that breached it, and select <strong>Go to breach</strong> to see a breach on the map. Right-click a zone and choose <strong>Assign to Alert Rule</strong> to add a rule without leaving the table.</p>
 <p>To test the alert set-up, select <strong>Simulate exclusion breach</strong> (the lightning button) above the table. See <a class="reference internal" href="../safety/index.html#checking-who-will-be-alerted"><span class="std std-ref">Checking who will be alerted</span></a>.</p>
 <section id="creating-a-zone">
 <h4>Creating a Zone<a class="headerlink" href="#creating-a-zone" title="Link to this heading">¶</a></h4>
-<p>Draw the zone with <strong>Create Zone</strong> in <a class="reference internal" href="../map/index.html#map-tools"><span class="std std-ref">Map tools</span></a> and choose <strong>Exclusion Zone</strong> in the pop-up. In <strong>Create New Exclusion Zone</strong>, enter a <strong>Name</strong>, choose a <strong>Type</strong>, and optionally a <strong>Parent Zone</strong>, <strong>Alert Rules</strong> and links. Select <strong>Create</strong>.</p>
+<p>Draw the zone with <strong>Create Zone</strong> on the <strong>Zones</strong> screen, as for <a class="reference internal" href="#creating-workzones">a workzone</a>, and choose <strong>Exclusion Zone</strong> in the pop-up. In <strong>Create New Exclusion Zone</strong>, enter a <strong>Name</strong>, choose a <strong>Type</strong>, and optionally a <strong>Parent Zone</strong>, <strong>Alert Rules</strong> and links. Select <strong>Create</strong>.</p>
 <p>To upload exclusion zones from a file, select <strong>Upload</strong>, then <strong>Upload exclusion zones</strong>. The steps are the same as <a class="reference internal" href="#uploading-workzones">uploading workzones</a>.</p>
 <div class="screenshot-placeholder admonition">
 <p class="admonition-title">Screenshot</p>
@@ -490,13 +495,22 @@
 </div>
 </section>
 </section>
+<section id="dynamic-exclusion-zones">
+<h3>Dynamic exclusion zones<a class="headerlink" href="#dynamic-exclusion-zones" title="Link to this heading">¶</a></h3>
+<p>A dynamic exclusion zone moves with a resource, such as a circle around an excavator. SMART raises a breach when another tracked resource comes inside it.</p>
+<ol class="arabic simple">
+<li><p>Select <strong>Create Zone</strong>, then <strong>Dynamic exclusion zone</strong>.</p></li>
+<li><p>Choose the <strong>Exclusion zone type</strong>, the <strong>Centre resource</strong> the zone follows and, if it carries one, its <strong>Bluetooth beacon</strong>.</p></li>
+<li><p>Set the <strong>Exclusion radius (metres)</strong> and select <strong>Create</strong>.</p></li>
+</ol>
+<p>GPS and Bluetooth both help detect breaches. Dynamic zones are an extra, advisory safety measure: the distances are estimates and don’t replace your collision-prevention controls. Alert rules can require the centre resource to be switched on and moving before a breach counts. See <a class="reference internal" href="../safety/index.html#rule-settings"><span class="std std-ref">Rule settings</span></a>.</p>
+</section>
 <section id="breach-alerts">
 <h3>Breach Alerts<a class="headerlink" href="#breach-alerts" title="Link to this heading">¶</a></h3>
-<p>Alert rules decide when a zone raises alerts, who is contacted and which roles are allowed in. Set them up in <a class="reference internal" href="../safety/index.html#alert-management"><span class="std std-ref">Alert Management</span></a>. The coloured dot beside each zone shows whether anyone will be contacted.</p>
+<p>Alert rules decide when a zone raises alerts, who is contacted and which roles are allowed in. Set them up in <a class="reference internal" href="../safety/index.html#alert-management"><span class="std std-ref">Alert Management</span></a>. To check who a zone will alert, use <a class="reference internal" href="../safety/index.html#checking-who-will-be-alerted"><span class="std std-ref">Zone coverage</span></a>.</p>
 <section id="breach-history">
 <h4>Breach History<a class="headerlink" href="#breach-history" title="Link to this heading">¶</a></h4>
 <p>To review past breaches, open <a class="reference internal" href="../analytics/breach-history.html"><span class="std std-doc">Breach History</span></a> in Analytics, or expand a zone in the <strong>Exclusion zones</strong> table.</p>
-<p>To delete a zone together with its breach records, use <strong>Delete zone + breaches</strong> in the zone’s menu. This can’t be undone.</p>
 </section>
 </section>
 <section id="alarm-buzzer">
@@ -507,7 +521,7 @@
 <section id="alert-zones">
 <h2>Alert zones<a class="headerlink" href="#alert-zones" title="Link to this heading">¶</a></h2>
 <p>Alert zones decide who is contacted when someone raises an SOS. When a device’s SOS button is pressed inside an alert zone, SMART contacts the people on the alert rules assigned to that zone.</p>
-<p>To create one, draw it with <strong>Create Zone</strong> in <a class="reference internal" href="../map/index.html#map-tools"><span class="std std-ref">Map tools</span></a> and choose <strong>Alert Zone</strong> in the pop-up. Enter a <strong>Name</strong> and <strong>Types</strong>, and optionally a <strong>Parent Zone</strong> and links, then select <strong>Draw</strong> if you want to change the shape. Assign rules to it in <a class="reference internal" href="../safety/index.html#assigning-rules-to-zones"><span class="std std-ref">Alert Management</span></a>.</p>
+<p>To create one, draw it with <strong>Create Zone</strong> on the <strong>Zones</strong> screen and choose <strong>Alert Zone</strong> in the pop-up. Enter a <strong>Name</strong> and <strong>Types</strong>, and optionally a <strong>Parent Zone</strong> and links, then select <strong>Draw</strong> if you want to change the shape. Add it to alert rules in <a class="reference internal" href="../safety/index.html#changing-a-rule"><span class="std std-ref">Alert Management</span></a>.</p>
 <p>The <strong>Alert Zones</strong> table lists each zone with its number of SOS alerts. Expand a zone to see each SOS, with the resource and time, and select <strong>Go to SOS</strong> to see it on the map. <strong>Simulate alert</strong> (the lightning button) previews who an SOS would reach.</p>
 <figure class="align-default" id="id5">
 <img alt="The Alert Zones table with a zone expanded" src="../_images/zones-alert-zones.jpg" />
@@ -543,25 +557,66 @@
 </section>
 <section id="placing-and-moving-a-structure">
 <h3>Placing and moving a structure<a class="headerlink" href="#placing-and-moving-a-structure" title="Link to this heading">¶</a></h3>
-<p>Drag a model from the <strong>Structures</strong> table onto the map to place it there. Each placement is a map instance, so one model can be placed several times.</p>
-<p>While you are placing an instance, the <strong>Structure placement</strong> panel lets you <strong>Move</strong>, <strong>Rotate</strong> and change the <strong>Height</strong>, or type an exact <strong>Longitude</strong>, <strong>Latitude</strong>, <strong>Heading</strong> and <strong>Elevation</strong>. Turn on <strong>Snap to ground</strong> to sit it on the terrain. Select <strong>Save placement</strong> when it is right, and <strong>Lock placement</strong> to stop it being moved by accident.</p>
-<p>Use <strong>Go to</strong> on an instance in the table to fly to it, and <strong>Adjust</strong> to move it again.</p>
+<p>Drag a model from the <strong>Structures</strong> table onto the map to place it there. Each placement is a map instance, so one model can be placed several times. Expand a model in the table to see its <strong>Map instances</strong>, each with its floors and whether it is shown or locked.</p>
+<p>While you are placing an instance, the <strong>Structure placement</strong> panel lets you <strong>Move</strong>, <strong>Rotate</strong> and change the <strong>Height</strong>, or type an exact <strong>Longitude</strong>, <strong>Latitude</strong>, <strong>Heading</strong> and <strong>Elevation</strong>. Turn on <strong>Snap to ground</strong> to sit it on the terrain, and <strong>Blend terrain to structure</strong> to smooth the ground up to its base. Select <strong>Save placement</strong> when it is right, and <strong>Lock placement</strong> to stop it being moved by accident.</p>
+<p>Use <strong>Go to</strong> on an instance to fly to it, and <strong>Adjust</strong> to move it again. To look inside, drag the <strong>Level</strong> slider to cut the structure away above a floor. You can choose to show only that floor’s resources, zones and beacons.</p>
+<p><strong>Archive instance</strong> takes one placement off the map. <strong>Archive structure</strong> archives the model and all its instances. You can bring them back from <strong>Archived structures</strong>.</p>
 </section>
-<section id="floors-and-floor-zones">
-<h3>Floors and floor zones<a class="headerlink" href="#floors-and-floor-zones" title="Link to this heading">¶</a></h3>
-<p>In <strong>Map Layers</strong>, each structure has its own section. Show or hide the parts of each floor, and use the cutaway to see inside.</p>
-<p>To create workzones for a floor, choose the floor under <strong>Structure floors</strong> and select <strong>Create floor workzone</strong>, or <strong>Assign zone</strong> to link an existing zone. <strong>Show floor zones</strong> shows them on the map.</p>
+</section>
+<section id="site-editor">
+<h2>Site Editor<a class="headerlink" href="#site-editor" title="Link to this heading">¶</a></h2>
+<p>The Site Editor is where you set up the inside of a structure, floor by floor: the zones on each floor, where the beacons and markers are, and how people can walk between rooms and floors. You need edit permission.</p>
+<p>Open it from the Main Menu (<strong>Site Editor</strong> under <strong>Project</strong>), or select <strong>Open Site Editor</strong> on an instance in the <strong>Structures</strong> table. Choose the <strong>Structure</strong>, the <strong>Instance</strong> and the floor. <strong>Floor view</strong> shows the floor plan from above; <strong>Structure view</strong> shows the whole model in 3D.</p>
+<div class="screenshot-placeholder admonition">
+<p class="admonition-title">Screenshot</p>
+<p>The Site Editor in Floor view</p>
+</div>
+<section id="floor-zones">
+<h3>Floor zones<a class="headerlink" href="#floor-zones" title="Link to this heading">¶</a></h3>
+<p>Workzones can be drawn on a floor so time inside a room or area counts in Analytics.</p>
+<ol class="arabic simple">
+<li><p>Select the <strong>Zones</strong> tab.</p></li>
+<li><p>Choose <strong>Draw rectangle</strong> or <strong>Draw polygon</strong> and draw the zone on the floor plan.</p></li>
+<li><p>Give it a <strong>Zone name</strong> and choose its settings.</p></li>
+</ol>
+<p>Select a zone to rename it, <strong>Edit points</strong> or <strong>Archive zone</strong>.</p>
+</section>
+<section id="beacons-and-markers">
+<h3>Beacons and markers<a class="headerlink" href="#beacons-and-markers" title="Link to this heading">¶</a></h3>
+<p>Bluetooth beacons let SMART locate people where GPS doesn’t reach. Each beacon needs a point on the floor plan that matches where it is mounted.</p>
+<ol class="arabic simple">
+<li><p>Select the <strong>Beacons &amp; Markers</strong> tab, then <strong>Beacon placement</strong>.</p></li>
+<li><p>Click the floor plan where the beacon is.</p></li>
+<li><p>In <strong>Configure beacon point</strong>, check the <strong>Position (m)</strong> and set its height, either <strong>Above floor</strong> or <strong>From ceiling</strong>.</p></li>
+<li><p>Under <strong>Assigned beacon</strong>, search by name or MAC address and choose the beacon.</p></li>
+</ol>
+<p>Use <strong>Move point</strong> or <strong>Remove point</strong> to change it later. <strong>Marker placement</strong> works the same way for named markers, such as an entry point or a muster point. Markers show on the map in the <strong>Markers</strong> section of <a class="reference internal" href="../map/index.html#map-layers"><span class="std std-ref">Map layers</span></a>.</p>
+</section>
+<section id="navigation">
+<h3>Navigation<a class="headerlink" href="#navigation" title="Link to this heading">¶</a></h3>
+<p>SMART uses each floor’s walkable layout to show people moving realistically between position reports, through doorways and up stairs.</p>
+<ul class="simple">
+<li><p><strong>Stairs:</strong> select <strong>Place stairs</strong>, choose how many floors they connect and set the <strong>Flight width (m)</strong>.</p></li>
+<li><p><strong>Doorways:</strong> click to place a doorway, then resize it from its edges. Mark building entrances as <strong>Exterior entrance</strong>.</p></li>
+<li><p><strong>Walls:</strong> <strong>Generate walls</strong> from the model, or draw your own with <strong>Create wall</strong>.</p></li>
+<li><p><strong>Preferred walkways:</strong> drag along the centre of a corridor that people normally use.</p></li>
+</ul>
+<p>Select <strong>Bake floor mesh</strong> to build the walkable layout, then <strong>Test navigation</strong> and <strong>Play route</strong> to check a route between two points.</p>
+</section>
+<section id="saving-your-changes">
+<h3>Saving your changes<a class="headerlink" href="#saving-your-changes" title="Link to this heading">¶</a></h3>
+<p>Select <strong>Apply</strong> to see a <strong>Review changes</strong> summary, then <strong>Confirm and apply</strong> to save. <strong>Keep editing</strong> goes back. If you close the editor with unsaved changes, SMART asks before discarding them. Each floor keeps a history of zone, beacon and marker changes.</p>
 </section>
 </section>
 <section id="beacons">
 <h2>Beacons<a class="headerlink" href="#beacons" title="Link to this heading">¶</a></h2>
-<p>Bluetooth beacons let SMART locate people where GPS doesn’t reach, such as inside buildings. SMART adds a beacon to the <strong>Beacons</strong> table when a tracking device first detects it. Give it a surveyed position so SMART can use it.</p>
-<ol class="arabic simple">
-<li><p>Select <strong>Structures</strong> in the navigation panel.</p></li>
-<li><p>In the <strong>Beacons</strong> table, select <strong>Place</strong> on the beacon’s row.</p></li>
-<li><p>Enter the surveyed <strong>Longitude (degrees)</strong>, <strong>Latitude (degrees)</strong> and <strong>Surveyed mounting elevation (metres)</strong>, then select <strong>Save beacon</strong>. The elevation is the beacon’s height in the project’s survey datum, not its height above the ground.</p></li>
-</ol>
-<p>Use <strong>Move</strong> to correct a position, <strong>Disable</strong> to stop SMART using a beacon, and <strong>Delete</strong> to remove it. A deleted beacon isn’t added again when devices detect it.</p>
+<p>SMART adds a beacon to the <strong>Beacons</strong> table when a tracking device first detects it. The table shows each beacon’s name, MAC address, position and when it was <strong>Last Detected</strong>. A warning shows if a beacon hasn’t been detected for a while, for example because its battery is flat.</p>
+<ul class="simple">
+<li><p><strong>Edit beacon name:</strong> give the beacon a name people recognise, such as its room.</p></li>
+<li><p><strong>Position:</strong> beacons placed in the Site Editor show <strong>Mounted in Floor View</strong>. Place a beacon from the <a class="reference internal" href="#beacons-and-markers">Site Editor</a>.</p></li>
+<li><p><strong>Disable beacon</strong> stops SMART using it, and <strong>Enable beacon</strong> turns it back on.</p></li>
+<li><p><strong>Archive beacon</strong> hides it. Restore it from <strong>Archived beacons</strong>.</p></li>
+</ul>
 <p>To show beacons, their labels and their range rings on the map, use the <strong>Beacons</strong> section in <a class="reference internal" href="../map/index.html#map-layers"><span class="std std-ref">Map layers</span></a>.</p>
 <div class="screenshot-placeholder admonition">
 <p class="admonition-title">Screenshot</p>
@@ -629,6 +684,7 @@
 <li><a class="reference internal" href="#workzones">Workzones</a><ul>
 <li><a class="reference internal" href="#creating-workzones">Creating Workzones</a></li>
 <li><a class="reference internal" href="#editing-workzones">Editing Workzones</a></li>
+<li><a class="reference internal" href="#archiving-and-restoring-zones">Archiving and restoring zones</a></li>
 <li><a class="reference internal" href="#uploading-workzones">Uploading Workzones</a></li>
 <li><a class="reference internal" href="#activity-assignment">Activity Assignment</a></li>
 <li><a class="reference internal" href="#workzone-types">Workzone Types</a></li>
@@ -642,6 +698,7 @@
 <li><a class="reference internal" href="#creating-a-zone">Creating a Zone</a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="#dynamic-exclusion-zones">Dynamic exclusion zones</a></li>
 <li><a class="reference internal" href="#breach-alerts">Breach Alerts</a><ul>
 <li><a class="reference internal" href="#breach-history">Breach History</a></li>
 </ul>
@@ -653,7 +710,13 @@
 <li><a class="reference internal" href="#structures-and-floors">Structures and floors</a><ul>
 <li><a class="reference internal" href="#adding-a-structure">Adding a structure</a></li>
 <li><a class="reference internal" href="#placing-and-moving-a-structure">Placing and moving a structure</a></li>
-<li><a class="reference internal" href="#floors-and-floor-zones">Floors and floor zones</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#site-editor">Site Editor</a><ul>
+<li><a class="reference internal" href="#floor-zones">Floor zones</a></li>
+<li><a class="reference internal" href="#beacons-and-markers">Beacons and markers</a></li>
+<li><a class="reference internal" href="#navigation">Navigation</a></li>
+<li><a class="reference internal" href="#saving-your-changes">Saving your changes</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#beacons">Beacons</a></li>

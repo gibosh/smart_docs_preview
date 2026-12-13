@@ -263,11 +263,11 @@
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../map/index.html">The Map</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../map/index.html#map-modes">Map modes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../map/index.html#live-and-historic">Live and Historic</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../map/index.html#timeline">Timeline</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../map/index.html#map-layers">Map layers</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../map/index.html#map-tools">Map tools</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../map/index.html#filters-and-search">Filters and search</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../map/index.html#measuring">Measuring</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../map/index.html#filters">Filters</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../map/index.html#legend">Legend</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../map/index.html#weather">Weather</a></li>
 </ul>
@@ -291,6 +291,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../zones/index.html#exclusion-zones">Exclusion Zones</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../zones/index.html#alert-zones">Alert zones</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../zones/index.html#structures-and-floors">Structures and floors</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../zones/index.html#site-editor">Site Editor</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../zones/index.html#beacons">Beacons</a></li>
 </ul>
 </li>
@@ -354,7 +355,7 @@
         </div>
         <article role="main" id="furo-main-content">
           
-<p class="page-eyebrow"><span>Administration</span><span class="page-updated">Updated 24 Nov 2026</span></p>
+<p class="page-eyebrow"><span>Administration</span><span class="page-updated">Updated 14 Dec 2026</span></p>
 <section id="administration">
 <h1>Administration<a class="headerlink" href="#administration" title="Link to this heading">¶</a></h1>
 <p>Administrators set up each project: its settings, its tracking devices and roles, and who can see and change what. These options are in the Main Menu (select the SMART logo in the navigation panel). You only see the ones your permissions allow.</p>
@@ -363,12 +364,17 @@
 <p>Open the Main Menu and select <strong>Project Settings</strong> under <strong>Project</strong>.</p>
 <section id="general">
 <h3>General<a class="headerlink" href="#general" title="Link to this heading">¶</a></h3>
-<p>Change the <strong>Project Name</strong> and the project’s <strong>Timezone</strong>. Times across SMART, including alert rule schedules, use this time zone unless a user chooses <strong>Local</strong> time in their display settings.</p>
+<p>Change the <strong>Project name</strong> and the project’s <strong>Time zone</strong>. Times across SMART, including alert rule schedules, use this time zone unless a user chooses <strong>Local</strong> time in their display settings.</p>
+<p>Two settings affect people tracked inside structures:</p>
+<ul class="simple">
+<li><p><strong>Two-step Bluetooth triangulation:</strong> refine a person’s position using only the beacons on the floor they were detected on, when there are enough of them.</p></li>
+<li><p><strong>Worker navigation:</strong> choose how SMART moves people between position reports, then select <strong>Save worker navigation</strong>. If someone can’t reach their next position in time, they jump to it.</p></li>
+</ul>
 </section>
 <section id="schedule">
 <h3>Schedule<a class="headerlink" href="#schedule" title="Link to this heading">¶</a></h3>
 <p>Shows the <strong>Current Schedule version</strong> (the one SMART compares site activity with) and the <strong>Baseline Schedule version</strong>. Contact LWARE support to change either.</p>
-<p>Under <strong>Schedule Versions</strong> you can see every schedule uploaded to the project, with its tasks, resources and zone assignments. To remove old versions, tick them and select <strong>Delete Selected</strong>. This deletes their P6 data and assignments for good. You can’t delete the current version.</p>
+<p>Under <strong>Schedule versions</strong> you can see every schedule uploaded to the project, with its resource and zone assignments. To remove old versions, tick them and select <strong>Archive selected</strong>. This archives their P6 data and assignments. You can’t archive the current version.</p>
 <figure class="align-default" id="id1">
 <img alt="The Schedule tab in Project Settings" src="../_images/admin-project-settings.png" />
 <figcaption>
@@ -378,7 +384,7 @@
 </section>
 <section id="work-day">
 <h3>Work Day<a class="headerlink" href="#work-day" title="Link to this heading">¶</a></h3>
-<p>Set the <strong>Shift Start</strong> and <strong>Shift End</strong> times. SMART uses the shift to estimate productivity and to set where the timeline starts when you jump to a day. If a schedule has been uploaded, Analytics uses the schedule’s calendars instead where they are available.</p>
+<p>Set the <strong>Shift start</strong> and <strong>Shift end</strong> times. SMART uses the shift to estimate productivity and to set where the timeline starts when you jump to a day. If a schedule has been uploaded, Analytics uses the schedule’s calendars instead where they are available.</p>
 </section>
 <section id="geofence">
 <h3>Geofence<a class="headerlink" href="#geofence" title="Link to this heading">¶</a></h3>
@@ -387,15 +393,19 @@
 <ul class="simple">
 <li><p><strong>Add polygon</strong> or <strong>Add rectangle</strong> to draw a zone. Tracking is recorded inside any zone marked <strong>Active</strong>. Inactive zones show in grey.</p></li>
 <li><p><strong>Cut out polygon</strong> or <strong>Cut out rectangle</strong> to remove an area, such as a neighbouring property, from every zone. Check the <strong>Cut-out preview</strong>, then select <strong>Apply cut-out to draft</strong>.</p></li>
-<li><p>Select a zone in the list to edit its corners, <strong>Zoom</strong> to it or <strong>Delete</strong> it. <strong>Fit project</strong> zooms to the whole geofence.</p></li>
+<li><p>Select a zone in the list to edit its corners, <strong>Zoom</strong> to it or <strong>Archive</strong> it. <strong>Fit project</strong> zooms to the whole geofence.</p></li>
 </ul>
-<p>Save your changes when you are done. They apply to new data only; data already recorded stays as it is. SOS alerts are always recorded, including outside the geofence and inside cut-outs.</p>
+<p>Select <strong>Save Changes</strong> when you are done. They apply to new data only; data already recorded stays as it is. SOS alerts are always recorded, including outside the geofence and inside cut-outs.</p>
 <figure class="align-default" id="id2">
 <img alt="Editing the project geofence" src="../_images/admin-geofence.jpg" />
 <figcaption>
 <p><span class="caption-text">Editing the project geofence</span><a class="headerlink" href="#id2" title="Link to this image">¶</a></p>
 </figcaption>
 </figure>
+</section>
+<section id="audit-log">
+<h3>Audit Log<a class="headerlink" href="#audit-log" title="Link to this heading">¶</a></h3>
+<p>The <strong>Audit Log</strong> tab lists every change made to the project: who made it, when, and what it changed. It covers zones, rules, contacts, devices, roles, users, schedules and settings. Filter it by <strong>User email</strong>, action or dates, and select <strong>Export CSV</strong> to download it. Only people who can manage users see this tab.</p>
 </section>
 </section>
 <section id="device-management">
@@ -446,7 +456,7 @@
 <ul class="simple">
 <li><p><strong>Add Role:</strong> enter the <strong>Role Name</strong>, choose a <strong>Parent Role</strong> (leave it empty for a root role), and <strong>Choose Icon</strong>. For plant, you can add the <strong>Model</strong>, <strong>Operating Weight (Tonnes)</strong>, <strong>Cost</strong> per hour and <strong>Fuel Consumption (L/hr)</strong> when idle and working. Analytics uses the costs and fuel figures.</p></li>
 <li><p><strong>Edit Role:</strong> change any of these. Moving a role to a new parent moves its child roles too.</p></li>
-<li><p><strong>Delete Role:</strong> only for roles with no assignments and no child roles.</p></li>
+<li><p><strong>Archive role:</strong> remove a role you no longer use.</p></li>
 <li><p><strong>Import from Schedule:</strong> if you have <a class="reference internal" href="../tasks/index.html#uploading-a-schedule"><span class="std std-ref">uploaded a schedule</span></a>, select the schedule’s resources to create matching roles, check the parent of each, and select <strong>Confirm</strong>.</p></li>
 </ul>
 <p>Zone types are managed in the <strong>Zone Types</strong> tab. See <a class="reference internal" href="../zones/index.html#workzone-types"><span class="std std-ref">Workzone Types</span></a>.</p>
@@ -496,9 +506,10 @@
 </div>
 <p>To set up your own groups, open <strong>User Groups</strong> under <strong>Users</strong> in the Main Menu and select <strong>New group</strong>. Give the group a name and choose its <strong>Access scope</strong>:</p>
 <ul class="simple">
-<li><p><strong>Project-wide:</strong> pick the actions members can take across the whole project: <strong>View SMART</strong>, <strong>Manage SMART</strong>, <strong>View schedules</strong>, <strong>Upload schedules</strong> and <strong>Manage users</strong>.</p></li>
-<li><p><strong>Selected role branches:</strong> members get read-only access to the resources and work in the role branches you choose, including roles added to those branches later. Turn on <strong>View all project safety alerts</strong> if they also need to see every breach and SOS.</p></li>
+<li><p><strong>Project-wide:</strong> pick the actions members can take across the whole project: <strong>View SMART</strong>, <strong>Manage SMART</strong>, <strong>View schedules</strong>, <strong>Upload schedules</strong>, <strong>Manage project forms</strong> and <strong>Manage users and permission groups</strong>.</p></li>
+<li><p><strong>Selected role branches:</strong> members get read-only access to the resources and work in the role branches you choose, including roles added to those branches later. Turn on <strong>View all project safety alerts</strong> if they also need to see every breach and SOS. A group with only that switch on shows as <strong>Safety alerts only</strong>.</p></li>
 </ul>
+<p>To remove a group, select <strong>Archive group</strong>.</p>
 <p>If your organisation signs in to SMART with company accounts, choose the <strong>Default group for new enterprise sign-ins</strong>: the access people get the first time they sign in to the project.</p>
 <figure class="align-default" id="id5">
 <img alt="Creating a permission group" src="../_images/admin-user-groups.png" />
@@ -510,7 +521,7 @@
 </section>
 <section id="recommendations-and-videos">
 <h2>Recommendations and videos<a class="headerlink" href="#recommendations-and-videos" title="Link to this heading">¶</a></h2>
-<p>Open the Main Menu and select <strong>Recommendations</strong> under <strong>Account</strong> to see what is left to set up on the project, such as assigning devices, uploading a schedule, creating work areas, adding costs to roles and setting up breach alerts. Select <strong>Go</strong> beside a recommendation to open the right screen. When there is nothing left, SMART says the project is fully set up.</p>
+<p>Open the Main Menu and select <strong>Recommendations</strong> under <strong>Help</strong> to see what is left to set up on the project, such as assigning devices, uploading a schedule, creating work areas, adding costs to roles and setting up breach alerts. Select <strong>Go</strong> beside a recommendation to open the right screen. When there is nothing left, SMART says the project is fully set up.</p>
 <p><strong>Videos</strong> opens the <strong>Training Videos</strong> list. Select <strong>Play Video</strong> to watch one.</p>
 </section>
 </section>
@@ -576,6 +587,7 @@
 <li><a class="reference internal" href="#schedule">Schedule</a></li>
 <li><a class="reference internal" href="#work-day">Work Day</a></li>
 <li><a class="reference internal" href="#geofence">Geofence</a></li>
+<li><a class="reference internal" href="#audit-log">Audit Log</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#device-management">Device Management</a><ul>

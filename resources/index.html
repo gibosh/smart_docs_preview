@@ -263,11 +263,11 @@
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../map/index.html">The Map</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../map/index.html#map-modes">Map modes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../map/index.html#live-and-historic">Live and Historic</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../map/index.html#timeline">Timeline</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../map/index.html#map-layers">Map layers</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../map/index.html#map-tools">Map tools</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../map/index.html#filters-and-search">Filters and search</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../map/index.html#measuring">Measuring</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../map/index.html#filters">Filters</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../map/index.html#legend">Legend</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../map/index.html#weather">Weather</a></li>
 </ul>
@@ -291,6 +291,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../zones/index.html#exclusion-zones">Exclusion Zones</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../zones/index.html#alert-zones">Alert zones</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../zones/index.html#structures-and-floors">Structures and floors</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../zones/index.html#site-editor">Site Editor</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../zones/index.html#beacons">Beacons</a></li>
 </ul>
 </li>
@@ -354,7 +355,7 @@
         </div>
         <article role="main" id="furo-main-content">
           
-<p class="page-eyebrow"><span>Resources and Crews</span><span class="page-updated">Updated 24 Nov 2026</span></p>
+<p class="page-eyebrow"><span>Resources and Crews</span><span class="page-updated">Updated 14 Dec 2026</span></p>
 <section id="resources-and-crews">
 <h1>Resources and Crews<a class="headerlink" href="#resources-and-crews" title="Link to this heading">¶</a></h1>
 <p>Resources are the people and equipment SMART tracks. Each tracking device is assigned to a resource with a role, such as “Excavator” or “Traffic Controller”, and usually a callsign. This page covers finding resources and what they have been doing, seeing who is in each zone, and grouping roles into crews for scheduling.</p>
@@ -377,7 +378,7 @@
 <td><p>SOS alerts and breaches in the selected time period. Select a badge to see the details.</p></td>
 </tr>
 <tr class="row-even"><td><p><strong>Status</strong></p></td>
-<td><p>Whether the device is reporting now. In Historic mode this is <strong>Recorded status</strong>, the status at the time on the timeline.</p></td>
+<td><p>Whether the device is reporting now, and when it was last heard. In Historic mode this is <strong>Recorded status</strong>, the status at the time on the timeline. For people, <strong>Track</strong> makes the map follow them. See <a class="reference internal" href="../map/index.html#following-a-person"><span class="std std-ref">Following a person</span></a>.</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Recorded</strong></p></td>
 <td><p>Hours recorded on site in the selected time period, counting completed hours only</p></td>
@@ -405,7 +406,6 @@
 <section id="live-tracking-by-zone">
 <h2>Live tracking by zone<a class="headerlink" href="#live-tracking-by-zone" title="Link to this heading">¶</a></h2>
 <p>Select <strong>Group Resources by Current Zone</strong> above the resources table to see which zone each resource is in right now, with one table per zone. Use <strong>Search all zone tables</strong> to find a resource across every zone. Select <strong>Return to ungrouped</strong> to go back to the single list.</p>
-<p>This view is in beta.</p>
 <div class="screenshot-placeholder admonition">
 <p class="admonition-title">Screenshot</p>
 <p>Resources grouped by their current zone</p>
@@ -426,8 +426,8 @@
 <section id="changing-or-removing-a-crew">
 <h3>Changing or removing a crew<a class="headerlink" href="#changing-or-removing-a-crew" title="Link to this heading">¶</a></h3>
 <ul class="simple">
-<li><p><strong>Edit Crew Members:</strong> add roles, change quantities, or select a role’s remove button to take it off. Select <strong>Done</strong> when you finish.</p></li>
-<li><p><strong>Disband Crew:</strong> delete the crew. This doesn’t change any tasks it was already used on.</p></li>
+<li><p><strong>Edit Crew Members:</strong> add roles, change quantities, or select <strong>Unassign role</strong> to take one off. Select <strong>Done</strong> when you finish.</p></li>
+<li><p><strong>Archive crew:</strong> remove the crew from the list. This doesn’t change any tasks it was already used on.</p></li>
 </ul>
 <figure class="align-default" id="id2">
 <img alt="The Resources &amp; Crews panel with a crew expanded" src="../_images/resources-crew-panel.jpg" />

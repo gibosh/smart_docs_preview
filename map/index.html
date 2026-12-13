@@ -263,11 +263,11 @@
 </ul>
 </li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">The Map</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="#map-modes">Map modes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#live-and-historic">Live and Historic</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#timeline">Timeline</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#map-layers">Map layers</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#map-tools">Map tools</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#filters-and-search">Filters and search</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#measuring">Measuring</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#filters">Filters</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#legend">Legend</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#weather">Weather</a></li>
 </ul>
@@ -291,6 +291,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../zones/index.html#exclusion-zones">Exclusion Zones</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../zones/index.html#alert-zones">Alert zones</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../zones/index.html#structures-and-floors">Structures and floors</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../zones/index.html#site-editor">Site Editor</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../zones/index.html#beacons">Beacons</a></li>
 </ul>
 </li>
@@ -354,13 +355,13 @@
         </div>
         <article role="main" id="furo-main-content">
           
-<p class="page-eyebrow"><span>The Map</span><span class="page-updated">Updated 24 Nov 2026</span></p>
+<p class="page-eyebrow"><span>The Map</span><span class="page-updated">Updated 14 Dec 2026</span></p>
 <section id="the-map">
 <h1>The Map<a class="headerlink" href="#the-map" title="Link to this heading">¶</a></h1>
-<p>The map shows where your people and equipment are, where they have been and how they moved around the site. You can watch it live, replay any past day, or look at everything that happened across a stretch of time.</p>
-<section id="map-modes">
-<h2>Map modes<a class="headerlink" href="#map-modes" title="Link to this heading">¶</a></h2>
-<p>The mode buttons on the right of the map set which point in time you are looking at. Select <strong>Map Mode</strong> to show them.</p>
+<p>The map shows where your people and equipment are, where they have been and how they moved around the site. You can watch it live or replay any moment in the past.</p>
+<section id="live-and-historic">
+<h2>Live and Historic<a class="headerlink" href="#live-and-historic" title="Link to this heading">¶</a></h2>
+<p>The map is always in one of two modes:</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
@@ -375,66 +376,62 @@
 <td><p>Watch the site during a shift</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Historic</strong></p></td>
-<td><p>Resources where they were at the time under the timeline cursor</p></td>
-<td><p>Check what was happening at a particular moment</p></td>
-</tr>
-<tr class="row-even"><td><p><strong>Window</strong></p></td>
-<td><p>Every position recorded between the two ends of a time window</p></td>
-<td><p>See which areas were busy and replay movement across a period</p></td>
+<td><p>Resources where they were at the time on the timeline</p></td>
+<td><p>Check or replay what happened at a particular time</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p><strong>Live</strong> only appears while the project is active. SMART opens in Live for active projects and in Historic for finished ones.</p>
-<p>If your project has drone or aerial imagery, an <strong>Imagery Overlay</strong> button sits below the modes. Select it to lay the imagery over the basemap, and select it again to hide it.</p>
-<figure class="align-default" id="id1">
-<img alt="The map mode buttons, with Imagery Overlay below them" src="../_images/map-mode-buttons.gif" />
-<figcaption>
-<p><span class="caption-text">The map mode buttons, with Imagery Overlay below them</span><a class="headerlink" href="#id1" title="Link to this image">¶</a></p>
-</figcaption>
-</figure>
+<p>SMART opens in Live for active projects and in Historic for finished ones. While the map is live, the timeline toolbar shows <strong>Live</strong>. Moving the timeline to an earlier time switches the map to Historic. To come back, select <strong>Go Live</strong>. It only appears while the project is active.</p>
 </section>
 <section id="timeline">
 <h2>Timeline<a class="headerlink" href="#timeline" title="Link to this heading">¶</a></h2>
-<p>The timeline runs along the bottom of the map in Historic and Window modes. A bar chart behind it shows how much activity was recorded at each point, so busy and quiet periods stand out. Select the <strong>−</strong> button at its left end to close the timeline and <strong>+</strong> to open it again.</p>
-<figure class="align-default" id="id2">
-<img alt="The timeline in Historic mode, with the activity chart and cursor" src="../_images/map-timeline-historic.gif" />
+<p>The timeline runs along the bottom of the map. A chart behind it shows how much movement was recorded at each point, so busy and quiet periods stand out. The marker on the timeline shows the time the map is showing.</p>
+<figure class="align-default" id="id1">
+<img alt="The timeline in Historic mode, with the movement chart and marker" src="../_images/map-timeline-historic.gif" />
 <figcaption>
-<p><span class="caption-text">The timeline in Historic mode, with the activity chart and cursor</span><a class="headerlink" href="#id2" title="Link to this image">¶</a></p>
+<p><span class="caption-text">The timeline in Historic mode, with the movement chart and marker</span><a class="headerlink" href="#id1" title="Link to this image">¶</a></p>
 </figcaption>
 </figure>
 <section id="moving-through-time">
 <h3>Moving through time<a class="headerlink" href="#moving-through-time" title="Link to this heading">¶</a></h3>
 <ul class="simple">
-<li><p><strong>Historic mode:</strong> drag the cursor along the timeline. The map updates to that moment.</p></li>
-<li><p><strong>Window mode:</strong> drag either end of the window to set the period. The map shows every position recorded inside it.</p></li>
-<li><p><strong>Zoom the timeline:</strong> scroll with the mouse wheel over it to see hours or weeks at a time, then drag to move along.</p></li>
-<li><p><strong>Jump to a day:</strong> select <strong>Move playback to date</strong> (the calendar) and pick a day. The timeline moves to that day, with the cursor at the start of your shift. If you were in Live mode, SMART switches to Historic.</p></li>
+<li><p><strong>Drag the timeline</strong> to scrub backwards or forwards. The map follows as you drag.</p></li>
+<li><p><strong>Jump to a day:</strong> select <strong>Move playback to date</strong> (the calendar) and pick a day. The timeline moves to that day, at the start of your shift.</p></li>
+<li><p><strong>Jump to an exact time:</strong> select the date and time shown in the toolbar to open <strong>Jump to time</strong>. Enter the <strong>Playback date and time</strong>, or choose a <strong>Time range</strong> for the timeline, such as <strong>This workday</strong> or <strong>From last week</strong>. You can show times in the <strong>Project Timezone</strong> or your <strong>Browser Timezone</strong>.</p></li>
 </ul>
-<p>The time under the cursor shows above the timeline, in the project’s time zone.</p>
+<p>The time in the toolbar uses the project’s time zone, shown beside it.</p>
 </section>
 <section id="playing-back-activity">
 <h3>Playing back activity<a class="headerlink" href="#playing-back-activity" title="Link to this heading">¶</a></h3>
-<p>Select <strong>Play animation</strong> to replay movement from the cursor onwards, and <strong>Pause animation</strong> to stop. In Window mode, playback loops within the window.</p>
-<p>Select <strong>Playback speed</strong> (the <strong>⋯</strong> button) to choose how fast it plays: 1×, 4×, 16×, 32×, 64×, 128× or 256×. SMART remembers your choice.</p>
+<p>Select <strong>Play</strong> to replay movement from the current time, and <strong>Pause</strong> to stop.</p>
+<p>Select <strong>More tools</strong> (the <strong>⋯</strong> button) for more playback options:</p>
+<ul class="simple">
+<li><p><strong>Playback speed:</strong> 1×, 2×, 4×, 16×, 32×, 64×, 128× or 256×. SMART remembers your choice.</p></li>
+<li><p><strong>Reverse:</strong> play backwards.</p></li>
+<li><p><strong>Rewind 1m</strong>, <strong>Rewind 5m</strong> and <strong>Rewind 10m:</strong> step back a few minutes, for example to watch a near miss again.</p></li>
+</ul>
+</section>
+<section id="following-a-person">
+<h3>Following a person<a class="headerlink" href="#following-a-person" title="Link to this heading">¶</a></h3>
+<p>To keep one person in view as the map plays, select <strong>Track</strong> beside them in the <a class="reference internal" href="../resources/index.html#resource-details"><span class="std std-ref">resources table</span></a> or in their pop-up on the map. The map follows them, including onto the right floor of a structure. Select <strong>Exit tracking</strong> in the timeline toolbar to stop.</p>
 </section>
 <section id="heatmap">
 <h3>Heatmap<a class="headerlink" href="#heatmap" title="Link to this heading">¶</a></h3>
-<p>In Window mode, select <strong>Show heatmap</strong> (the hexagon button) to colour the map by how much time resources spent in each area. Select <strong>Hide heatmap</strong> to turn it off. The button is greyed out in the other modes.</p>
+<p>Select <strong>More tools</strong>, then <strong>Show heatmap</strong>, to colour the map by how much time resources spent in each area. The heatmap covers the time period chosen in the summary strip. Select <strong>Hide heatmap</strong> to turn it off.</p>
 </section>
 <section id="recording-a-video">
 <h3>Recording a video<a class="headerlink" href="#recording-a-video" title="Link to this heading">¶</a></h3>
-<p>Select <strong>Start Recording</strong> (the red dot) to record what the map shows, for example while playback runs. The dot pulses while it records. Select <strong>Stop Recording</strong> when you are done. In the <strong>Download Recording</strong> window, change the <strong>Filename</strong> if you like, then select <strong>Download</strong> to save the video.</p>
+<p>Select <strong>More tools</strong>, then <strong>Start Recording</strong>, to record what the map shows, for example while playback runs. The <strong>More tools</strong> button is highlighted while it records. Select <strong>Stop Recording</strong> when you are done. In the <strong>Download Recording</strong> window, change the <strong>Filename</strong> if you like, then select <strong>Download</strong> to save the video.</p>
 </section>
 </section>
 <section id="map-layers">
 <h2>Map layers<a class="headerlink" href="#map-layers" title="Link to this heading">¶</a></h2>
-<p>Select <strong>Map Layers</strong> on the right of the map to choose what the map shows. Each section opens and closes, and the switch beside its name shows or hides the whole layer. SMART remembers your layer settings on this browser. To go back to the defaults, select <strong>Reset</strong> at the bottom of the panel.</p>
-<p>Your saved camera views are at the top of this panel. See <a class="reference internal" href="../getting-started/index.html#saved-cameras"><span class="std std-ref">Saved cameras</span></a>.</p>
-<figure class="align-default" id="id3">
+<p>Select <strong>Map Layers</strong> in the timeline toolbar, or press <strong>L</strong>, to choose what the map shows. Each section opens and closes, and the switch beside its name shows or hides the whole layer. SMART remembers your layer settings on this browser. To go back to the defaults, select <strong>Reset to default</strong> at the bottom of the panel.</p>
+<figure class="align-default" id="id2">
 <img alt="The Map Layers panel" src="../_images/map-layers.gif" />
 <figcaption>
-<p><span class="caption-text">The Map Layers panel</span><a class="headerlink" href="#id3" title="Link to this image">¶</a></p>
+<p><span class="caption-text">The Map Layers panel</span><a class="headerlink" href="#id2" title="Link to this image">¶</a></p>
 </figcaption>
 </figure>
 <section id="resources">
@@ -447,23 +444,17 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Resource roles</strong></p></td>
-<td><p>Show only the roles you pick. See <a class="reference internal" href="#filters-and-search">Filters and search</a>.</p></td>
+<tr class="row-even"><td><p><strong>Roles</strong></p></td>
+<td><p>Show only the roles you pick. See <a class="reference internal" href="#filters">Filters</a>.</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Labels</strong> and <strong>Label field</strong></p></td>
-<td><p>Show a label beside each resource and choose what it shows, such as role or device serial.</p></td>
+<td><p>Show a label beside each resource and choose what it shows, such as role or callsign.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Show personnel</strong></p></td>
-<td><p>Show or hide people, leaving equipment on the map.</p></td>
-</tr>
-<tr class="row-odd"><td><p><strong>Hide charging Personnel devices</strong></p></td>
+<tr class="row-even"><td><p><strong>Hide charging Personnel devices</strong></p></td>
 <td><p>Hide personnel devices that are on charge.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Interpolate positions</strong></p></td>
-<td><p>Move people smoothly between recorded positions. Turn it off to see each position exactly as recorded.</p></td>
-</tr>
-<tr class="row-odd"><td><p><strong>Show through-wall outlines</strong></p></td>
-<td><p>Show people as outlines when they are inside or behind a structure.</p></td>
+<tr class="row-odd"><td><p><strong>Show next worker ping</strong>, <strong>Pulse on worker pings</strong>, <strong>Show next worker pings and progress</strong></p></td>
+<td><p>Options for seeing when people’s devices report a new position during playback. They are most useful inside structures.</p></td>
 </tr>
 <tr class="row-even"><td><p><strong>Colours</strong></p></td>
 <td><p>Colour resources by a property, such as role. Each value gets its own colour, shown in the legend.</p></td>
@@ -495,76 +486,43 @@
 <li><p><strong>Map image type:</strong> <strong>Map</strong> shows roads and places. <strong>Hybrid</strong>, where available, shows satellite imagery.</p></li>
 <li><p><strong>Terrain quality:</strong> <strong>Performance</strong>, <strong>Balanced</strong> or <strong>Detail</strong>. Choose Performance on slower computers.</p></li>
 <li><p><strong>Elevation contours:</strong> show height contour lines, where available.</p></li>
+<li><p><strong>Ambient occlusion (SSAO):</strong> adds soft shading that makes 3D shapes easier to read. Turn it off if the map is slow.</p></li>
 </ul>
 </section>
-<section id="structures-and-beacons">
-<h3>Structures and beacons<a class="headerlink" href="#structures-and-beacons" title="Link to this heading">¶</a></h3>
-<p>If your project has 3D structures, each structure has its own section. You can show or hide each part of the model, grouped by floor, and work with floor zones. See <a class="reference internal" href="../zones/index.html#structures-and-floors"><span class="std std-ref">Structures and floors</span></a>.</p>
-<p>The <strong>Beacons</strong> section shows or hides Bluetooth beacons, their labels and their range rings. See <a class="reference internal" href="../zones/index.html#beacons"><span class="std std-ref">Beacons</span></a>.</p>
+<section id="structures-beacons-and-markers">
+<h3>Structures, beacons and markers<a class="headerlink" href="#structures-beacons-and-markers" title="Link to this heading">¶</a></h3>
+<p>If your project has 3D structures, each structure has its own section. You can show or hide each part of the model, grouped by floor. See <a class="reference internal" href="../zones/index.html#structures-and-floors"><span class="std std-ref">Structures and floors</span></a>.</p>
+<p>The <strong>Beacons</strong> section shows or hides Bluetooth beacons, with <strong>Show labels</strong> and <strong>Show rings</strong> for their names and range. The <strong>Markers</strong> section shows or hides the markers placed on structure floors. See <a class="reference internal" href="../zones/index.html#beacons-and-markers"><span class="std std-ref">Beacons and markers</span></a>.</p>
 </section>
 </section>
-<section id="map-tools">
-<h2>Map tools<a class="headerlink" href="#map-tools" title="Link to this heading">¶</a></h2>
-<p>Select <strong>Map Tools</strong> on the right of the map to open the drawing tools. Select a tool to start, and select it again to put it away.</p>
-<div class="table-wrapper colwidths-auto docutils container">
-<table class="docutils align-default">
-<thead>
-<tr class="row-odd"><th class="head"><p>Tool</p></th>
-<th class="head"><p>Buttons</p></th>
-<th class="head"><p>What it does</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p><strong>Create Zone</strong></p></td>
-<td><p>Rectangle (click and drag) or polygon (click to place each corner)</p></td>
-<td><p>Draws a new zone. When you finish, the zone window opens so you can name it and choose its type. See <a class="reference internal" href="../zones/index.html#creating-workzones"><span class="std std-ref">Creating Workzones</span></a>.</p></td>
-</tr>
-<tr class="row-odd"><td><p><strong>Select Area</strong></p></td>
-<td><p>Rectangle or polygon</p></td>
-<td><p>Marks out an area. The map and tables then only show resources inside it.</p></td>
-</tr>
-<tr class="row-even"><td><p><strong>Measure Distance</strong></p></td>
-<td><p>Line or area</p></td>
-<td><p>Measures a distance or an area. Click the map to place each point.</p></td>
-</tr>
-<tr class="row-odd"><td><p><strong>Edit Zone</strong></p></td>
-<td><p>One button</p></td>
-<td><p>Changes a zone’s shape. Select the tool, then select the zone.</p></td>
-</tr>
-</tbody>
-</table>
-</div>
-<figure class="align-default" id="id4">
-<img alt="The map tools" src="../_images/map-tools.jpg" />
-<figcaption>
-<p><span class="caption-text">The map tools</span><a class="headerlink" href="#id4" title="Link to this image">¶</a></p>
-</figcaption>
-</figure>
+<section id="measuring">
+<h2>Measuring<a class="headerlink" href="#measuring" title="Link to this heading">¶</a></h2>
+<p>Select <strong>More tools</strong>, then <strong>Measure distance</strong> or <strong>Measure area</strong>. Click the map to place each point. Select the tool again to put it away.</p>
+<p>To draw or reshape zones, use <strong>Create Zone</strong> and <strong>Edit Shape</strong> on the <strong>Zones</strong> screen. See <a class="reference internal" href="../zones/index.html#creating-workzones"><span class="std std-ref">Creating Workzones</span></a>.</p>
 </section>
-<section id="filters-and-search">
-<h2>Filters and search<a class="headerlink" href="#filters-and-search" title="Link to this heading">¶</a></h2>
+<section id="filters">
+<h2>Filters<a class="headerlink" href="#filters" title="Link to this heading">¶</a></h2>
 <p>Filters narrow the map and the tables to the resources you want to see.</p>
 <ul class="simple">
-<li><p><strong>By role:</strong> in <strong>Map Layers</strong>, under <strong>Resources</strong>, open <strong>Resource roles</strong>. Search for a role or tick the roles to show. <strong>All roles</strong> shows everything again.</p></li>
-<li><p><strong>From a resource on the map:</strong> select a resource, then select the filter button in its pop-up. The main button shows only that resource. The arrow beside it offers <strong>Filter Role</strong> (everyone with the same role) and <strong>Filter Root Role</strong> (everyone under the same top-level role).</p></li>
-<li><p><strong>From a zone on the map:</strong> select a workzone, then select <strong>Filter In Zone</strong> to show only what happened in that zone. The zone pop-up also has buttons to edit the zone and to open any links saved with it.</p></li>
-<li><p><strong>By area:</strong> use <strong>Select Area</strong> in <a class="reference internal" href="#map-tools">Map tools</a>.</p></li>
+<li><p><strong>By role:</strong> in <strong>Map Layers</strong>, under <strong>Resources</strong>, open <strong>Roles</strong>. Search for a role or tick the roles to show. <strong>All roles</strong> shows everything again.</p></li>
+<li><p><strong>From a resource on the map:</strong> select a resource, then select the filter button in its pop-up. <strong>Filter Resource</strong> shows only that resource, <strong>Filter Role</strong> shows everyone with the same role and <strong>Filter Root Role</strong> shows everyone under the same top-level role.</p></li>
+<li><p><strong>By zone:</strong> select one or more zones on the map. The resources and the zone tables then show only those zones. Select <strong>Clear</strong> in the banner above the tables to show everything again.</p></li>
 </ul>
-<p>While any filter is on, a <strong>Clear map filters</strong> button appears with the other map buttons. Select it to remove every filter at once.</p>
-<figure class="align-default" id="id5">
+<p>While any filter is on, a <strong>Clear map filters</strong> button appears on the map, with the number of filters. Select it to remove every filter at once.</p>
+<figure class="align-default" id="id3">
 <img alt="A resource pop-up with the filter menu open" src="../_images/map-resource-popup.jpg" />
 <figcaption>
-<p><span class="caption-text">A resource pop-up with the filter menu open</span><a class="headerlink" href="#id5" title="Link to this image">¶</a></p>
+<p><span class="caption-text">A resource pop-up with the filter menu open</span><a class="headerlink" href="#id3" title="Link to this image">¶</a></p>
 </figcaption>
 </figure>
 </section>
 <section id="legend">
 <h2>Legend<a class="headerlink" href="#legend" title="Link to this heading">¶</a></h2>
-<p>Select <strong>Open Legend</strong> to see what the colours on the map mean: the colour of each resource group, the project boundary and any area you have selected. Select <strong>Close Legend</strong> to hide it.</p>
+<p>Select <strong>Legend</strong> in the timeline toolbar to see what the colours on the map mean: each resource group, the project zones, restricted zones and any selection. Select <strong>Hide legend</strong> to close it.</p>
 </section>
 <section id="weather">
 <h2>Weather<a class="headerlink" href="#weather" title="Link to this heading">¶</a></h2>
-<p>The weather box beside the summary strip shows the current temperature on site, with wind speed and direction. Select it to open the full <a class="reference internal" href="../analytics/weather-observations.html"><span class="std std-doc">Weather Observations</span></a> in Analytics.</p>
+<p>The weather box beside the summary strip shows the current temperature on site, with wind speed and direction. Select it to open <a class="reference internal" href="../analytics/weather-observations.html"><span class="std std-doc">Weather Observations</span></a> in Analytics.</p>
 </section>
 </section>
 
@@ -624,10 +582,11 @@
           <div class="toc-tree">
             <ul>
 <li><a class="reference internal" href="#">The Map</a><ul>
-<li><a class="reference internal" href="#map-modes">Map modes</a></li>
+<li><a class="reference internal" href="#live-and-historic">Live and Historic</a></li>
 <li><a class="reference internal" href="#timeline">Timeline</a><ul>
 <li><a class="reference internal" href="#moving-through-time">Moving through time</a></li>
 <li><a class="reference internal" href="#playing-back-activity">Playing back activity</a></li>
+<li><a class="reference internal" href="#following-a-person">Following a person</a></li>
 <li><a class="reference internal" href="#heatmap">Heatmap</a></li>
 <li><a class="reference internal" href="#recording-a-video">Recording a video</a></li>
 </ul>
@@ -637,11 +596,11 @@
 <li><a class="reference internal" href="#alerts">Alerts</a></li>
 <li><a class="reference internal" href="#zones">Zones</a></li>
 <li><a class="reference internal" href="#basemap">Basemap</a></li>
-<li><a class="reference internal" href="#structures-and-beacons">Structures and beacons</a></li>
+<li><a class="reference internal" href="#structures-beacons-and-markers">Structures, beacons and markers</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#map-tools">Map tools</a></li>
-<li><a class="reference internal" href="#filters-and-search">Filters and search</a></li>
+<li><a class="reference internal" href="#measuring">Measuring</a></li>
+<li><a class="reference internal" href="#filters">Filters</a></li>
 <li><a class="reference internal" href="#legend">Legend</a></li>
 <li><a class="reference internal" href="#weather">Weather</a></li>
 </ul>
