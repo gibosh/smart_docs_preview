@@ -15,3 +15,44 @@ li > p {
 .toctree-wrapper > section:first-of-type > h3 {
     page-break-before: avoid;
 }
+
+/* Keep the numbered clauses in the page outline at Furo's h3 size. */
+#smart-mobile-app-privacy-policy > section > h2,
+#smart-mobile-app-terms-of-service-and-end-user-licence-agreement > section > h2 {
+    font-size: 1.5em;
+}
+
+.deletion-request {
+    display: grid;
+    gap: .65rem;
+    margin: 1.5rem 0;
+    padding: 1.25rem;
+    border: 1px solid var(--color-background-border);
+    border-radius: .4rem;
+    background: var(--color-background-secondary);
+}
+.deletion-request label { font-weight: 600; }
+.deletion-request input {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    max-width: 32rem;
+    margin-bottom: .5rem;
+    padding: .65rem;
+    border: 1px solid var(--color-foreground-muted);
+    border-radius: .25rem;
+    background: var(--color-background-primary);
+    color: var(--color-foreground-primary);
+    font: inherit;
+}
+.deletion-request button {
+    justify-self: start;
+    padding: .7rem 1rem;
+    border: 0;
+    border-radius: .25rem;
+    background: var(--color-foreground-primary);
+    color: var(--color-background-primary);
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+}

@@ -12,7 +12,7 @@
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
-    <link rel="stylesheet" type="text/css" href="../_static/smart.css?v=abf2b09e" />
+    <link rel="stylesheet" type="text/css" href="../_static/smart.css?v=ea82dd2c" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
     
     
@@ -279,6 +279,15 @@
 <li class="toctree-l2"><a class="reference internal" href="../safety/index.html#breach-and-sos-history">Breach and SOS history</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../mobile/index.html">Mobile App</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#signing-in">Signing in</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#reporting-a-hazard">Reporting a hazard</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#other-site-forms">Other site forms</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#if-a-report-doesn-t-send">If a report doesn’t send</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#what-happens-to-a-report">What happens to a report</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#your-account">Your account</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../resources/index.html">Resources and Crews</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="../resources/index.html#resource-details">Resource details</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../resources/index.html#live-tracking-by-zone">Live tracking by zone</a></li>
@@ -316,6 +325,7 @@
 <li class="toctree-l2"><a class="reference internal" href="#project-settings">Project Settings</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#device-management">Device Management</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#user-management">User Management</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#forms">Forms</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#recommendations-and-videos">Recommendations and videos</a></li>
 </ul>
 </li>
@@ -475,7 +485,7 @@
 <h3>Adding New Users<a class="headerlink" href="#adding-new-users" title="Link to this heading">¶</a></h3>
 <ol class="arabic simple">
 <li><p>Select <strong>Add User</strong>.</p></li>
-<li><p>Enter their <strong>Email</strong> and <strong>Name</strong>, and choose their <strong>Permission groups</strong>.</p></li>
+<li><p>Enter their <strong>Email</strong> and <strong>Name</strong>, and choose one or more <strong>Permission groups</strong>.</p></li>
 <li><p>Select <strong>Create</strong>. SMART sends them a welcome email with a link to set up their account.</p></li>
 </ol>
 <p>To change someone’s details or groups, select <strong>Edit user</strong>. To take away their access, select them and select <strong>Remove User</strong>.</p>
@@ -483,7 +493,7 @@
 </section>
 <section id="permission-groups">
 <h3>Permission groups<a class="headerlink" href="#permission-groups" title="Link to this heading">¶</a></h3>
-<p>Every user belongs to a permission group. New projects have three:</p>
+<p>Every user belongs to one or more permission groups. New projects have three:</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
@@ -492,19 +502,19 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Administrator</strong></p></td>
-<td><p>Do everything, including changing project settings and adding users</p></td>
+<tr class="row-even"><td><p><strong>Global Administrator</strong></p></td>
+<td><p>Manage the project, its users and its permission groups</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>SMART Coordinator</strong></p></td>
-<td><p>Manage devices and assignments, but not users</p></td>
+<tr class="row-odd"><td><p><strong>Global Read/Write Access</strong></p></td>
+<td><p>View and manage SMART data, including devices and alerts, and view and upload schedules. Managing users needs its own permission.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>SMART Read-Only Access</strong></p></td>
-<td><p>View project data without changing anything</p></td>
+<tr class="row-even"><td><p><strong>Global Read Access</strong></p></td>
+<td><p>View SMART data, schedules, alert rules, contacts and zone assignments without changing anything</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>To set up your own groups, open <strong>User Groups</strong> under <strong>Users</strong> in the Main Menu and select <strong>New group</strong>. Give the group a name and choose its <strong>Access scope</strong>:</p>
+<p>Open <strong>User Groups</strong> to see what each group can do. You can change the read and read/write groups, or set up your own. To set up your own groups, open <strong>User Groups</strong> under <strong>Users</strong> in the Main Menu and select <strong>New group</strong>. Give the group a name and choose its <strong>Access scope</strong>:</p>
 <ul class="simple">
 <li><p><strong>Project-wide:</strong> pick the actions members can take across the whole project: <strong>View SMART</strong>, <strong>Manage SMART</strong>, <strong>View schedules</strong>, <strong>Upload schedules</strong>, <strong>Manage project forms</strong> and <strong>Manage users and permission groups</strong>.</p></li>
 <li><p><strong>Selected role branches:</strong> members get read-only access to the resources and work in the role branches you choose, including roles added to those branches later. Turn on <strong>View all project safety alerts</strong> if they also need to see every breach and SOS. A group with only that switch on shows as <strong>Safety alerts only</strong>.</p></li>
@@ -517,6 +527,58 @@
 <p><span class="caption-text">Creating a permission group</span><a class="headerlink" href="#id5" title="Link to this image">¶</a></p>
 </figcaption>
 </figure>
+</section>
+</section>
+<section id="forms">
+<h2>Forms<a class="headerlink" href="#forms" title="Link to this heading">¶</a></h2>
+<p>Forms are filled in on site with the <a class="reference internal" href="../mobile/index.html"><span class="std std-doc">mobile app</span></a>. Every project has the built-in <strong>Hazard Report</strong>, and you can add your own, such as inspections or near-miss reports. You need the <strong>Manage project forms</strong> permission.</p>
+<p>Select <strong>Forms</strong> in the navigation panel. The list shows each form with its status (<strong>Published</strong>, <strong>Unpublished changes</strong> or <strong>Archived</strong>), its version and how many times it has been submitted.</p>
+<section id="creating-or-changing-a-form">
+<h3>Creating or changing a form<a class="headerlink" href="#creating-or-changing-a-form" title="Link to this heading">¶</a></h3>
+<ol class="arabic simple">
+<li><p>Select <strong>New form</strong>, or select a form in the list.</p></li>
+<li><p>Under <strong>Form details</strong>, enter the <strong>Form name</strong> and a <strong>Description</strong>. The description shows under the name in the app.</p></li>
+<li><p>Build each section: give it a <strong>Section heading</strong>, then add fields with <strong>Add field</strong>. For each field, enter the <strong>Field label</strong>, choose the <strong>Input type</strong> and tick <strong>Required</strong> if people must fill it in. Use <strong>Up</strong>, <strong>Down</strong> and <strong>Remove</strong> to arrange the fields.</p></li>
+<li><p>Select <strong>Publish</strong>. The form appears in the app straight away, with a new version number. Reports already submitted keep the version they were made with.</p></li>
+</ol>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Input type</p></th>
+<th class="head"><p>Collects</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>text</strong> and <strong>textarea</strong></p></td>
+<td><p>A short or long answer</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>number</strong></p></td>
+<td><p>A number</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>select</strong> and <strong>multiselect</strong></p></td>
+<td><p>One or several choices from a list you enter. A list can depend on the answer to another field, under <strong>Choices depend on</strong>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>checkbox</strong></p></td>
+<td><p>A tick</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>datetime</strong></p></td>
+<td><p>A date and time</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>media</strong></p></td>
+<td><p>Photos and videos</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>location</strong></p></td>
+<td><p>A pin on the map</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>To take a form out of the app, select <strong>Archive form</strong>.</p>
+</section>
+<section id="alerts-from-forms">
+<h3>Alerts from forms<a class="headerlink" href="#alerts-from-forms" title="Link to this heading">¶</a></h3>
+<p>To raise an alert each time a form is submitted, turn on <strong>Create alert on submission</strong> under <strong>Submission alerts</strong>, and choose a <strong>Project alert type</strong>. To add a new type, enter its name and select <strong>Create type</strong>. Then add that type to an alert rule, so the right people are told. See <a class="reference internal" href="../safety/index.html#creating-an-alert-rule"><span class="std std-ref">Creating an alert rule</span></a>.</p>
+<p>The Hazard Report uses its own <strong>Hazard report</strong> and <strong>Hazard proximity</strong> events. See <a class="reference internal" href="../safety/index.html#events"><span class="std std-ref">Events</span></a>.</p>
 </section>
 </section>
 <section id="recommendations-and-videos">
@@ -602,6 +664,11 @@
 <li><a class="reference internal" href="#permission-groups">Permission groups</a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="#forms">Forms</a><ul>
+<li><a class="reference internal" href="#creating-or-changing-a-form">Creating or changing a form</a></li>
+<li><a class="reference internal" href="#alerts-from-forms">Alerts from forms</a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#recommendations-and-videos">Recommendations and videos</a></li>
 </ul>
 </li>
@@ -618,6 +685,6 @@
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
-    <script src="../_static/smart.js?v=e59f8282"></script>
+    <script src="../_static/smart.js?v=83a6c868"></script>
     </body>
 </html>

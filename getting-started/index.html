@@ -12,7 +12,7 @@
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
-    <link rel="stylesheet" type="text/css" href="../_static/smart.css?v=abf2b09e" />
+    <link rel="stylesheet" type="text/css" href="../_static/smart.css?v=ea82dd2c" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
     
     
@@ -279,6 +279,15 @@
 <li class="toctree-l2"><a class="reference internal" href="../safety/index.html#breach-and-sos-history">Breach and SOS history</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../mobile/index.html">Mobile App</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#signing-in">Signing in</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#reporting-a-hazard">Reporting a hazard</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#other-site-forms">Other site forms</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#if-a-report-doesn-t-send">If a report doesn’t send</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#what-happens-to-a-report">What happens to a report</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#your-account">Your account</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../resources/index.html">Resources and Crews</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="../resources/index.html#resource-details">Resource details</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../resources/index.html#live-tracking-by-zone">Live tracking by zone</a></li>
@@ -316,6 +325,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../administration/index.html#project-settings">Project Settings</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../administration/index.html#device-management">Device Management</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../administration/index.html#user-management">User Management</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../administration/index.html#forms">Forms</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../administration/index.html#recommendations-and-videos">Recommendations and videos</a></li>
 </ul>
 </li>
@@ -360,6 +370,7 @@
 <h1>Getting Started<a class="headerlink" href="#getting-started" title="Link to this heading">¶</a></h1>
 <p>SMART shows where people and equipment are on your project, and where they have been. Small tracking devices report each resource’s position. SMART puts those positions on a 3D map of the site, together with your work areas, exclusion zones and schedule. You can watch the site live, replay any moment in the past and see how the work compares with the plan.</p>
 <p>You don’t need to be a planner or a surveyor to use SMART. If you can use an online map, you can find your way around.</p>
+<p>People on site can also use the <a class="reference internal" href="../mobile/index.html"><span class="std std-doc">SMART mobile app</span></a> to report hazards and fill in site forms from their phone.</p>
 <section id="your-first-ten-minutes">
 <h2>Your first ten minutes<a class="headerlink" href="#your-first-ten-minutes" title="Link to this heading">¶</a></h2>
 <ol class="arabic simple">
@@ -403,7 +414,7 @@
 <td><p>An area that some or all resources must stay out of. Entering one is a <em>breach</em>.</p></td>
 </tr>
 <tr class="row-odd"><td><p>Alert</p></td>
-<td><p>A notice that something needs attention, such as a breach or an SOS from a device.</p></td>
+<td><p>A notice that something needs attention, such as a breach, an SOS from a device or a hazard report.</p></td>
 </tr>
 <tr class="row-even"><td><p>Task</p></td>
 <td><p>An activity from your project schedule.</p></td>
@@ -492,16 +503,19 @@
 <tr class="row-even"><td><p><strong>Zones</strong></p></td>
 <td><p>The tables of workzones, exclusion zones and alert zones. See <a class="reference internal" href="../zones/index.html"><span class="std std-doc">Zones and Structures</span></a>.</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Structures</strong></p></td>
+<tr class="row-odd"><td><p><strong>Forms</strong></p></td>
+<td><p>The site forms filled in with the mobile app, for people who manage them. See <a class="reference internal" href="../administration/index.html#forms"><span class="std std-ref">Forms</span></a>.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Structures</strong></p></td>
 <td><p>The tables of 3D structures and Bluetooth beacons. See <a class="reference internal" href="../zones/index.html#structures-and-floors"><span class="std std-ref">Structures and floors</span></a>.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Tasks</strong></p></td>
+<tr class="row-odd"><td><p><strong>Tasks</strong></p></td>
 <td><p>The project schedule as a Gantt chart. See <a class="reference internal" href="../tasks/index.html"><span class="std std-doc">Tasks and Schedule</span></a>.</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Analytics</strong></p></td>
+<tr class="row-even"><td><p><strong>Analytics</strong></p></td>
 <td><p>Dashboards for the project. See <a class="reference internal" href="../analytics/index.html"><span class="std std-doc">Analytics</span></a>.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Alert</strong></p></td>
+<tr class="row-odd"><td><p><strong>Alert</strong></p></td>
 <td><p>Alerts as they happen (<strong>Workflows</strong>) and the alert set-up (<strong>Management</strong>). See <a class="reference internal" href="../safety/index.html"><span class="std std-doc">Safety and Alerts</span></a>.</p></td>
 </tr>
 </tbody>
@@ -780,6 +794,6 @@
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
-    <script src="../_static/smart.js?v=e59f8282"></script>
+    <script src="../_static/smart.js?v=83a6c868"></script>
     </body>
 </html>

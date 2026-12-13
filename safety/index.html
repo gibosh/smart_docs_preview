@@ -3,7 +3,7 @@
   <head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Resources and Crews" href="../resources/index.html"><link rel="prev" title="The Map" href="../map/index.html">
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Mobile App" href="../mobile/index.html"><link rel="prev" title="The Map" href="../map/index.html">
         <link rel="prefetch" href="../_static/logo-light.png" as="image">
         <link rel="prefetch" href="../_static/logo-dark.png" as="image">
 
@@ -12,7 +12,7 @@
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
-    <link rel="stylesheet" type="text/css" href="../_static/smart.css?v=abf2b09e" />
+    <link rel="stylesheet" type="text/css" href="../_static/smart.css?v=ea82dd2c" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
     
     
@@ -279,6 +279,15 @@
 <li class="toctree-l2"><a class="reference internal" href="#breach-and-sos-history">Breach and SOS history</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../mobile/index.html">Mobile App</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#signing-in">Signing in</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#reporting-a-hazard">Reporting a hazard</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#other-site-forms">Other site forms</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#if-a-report-doesn-t-send">If a report doesn’t send</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#what-happens-to-a-report">What happens to a report</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../mobile/index.html#your-account">Your account</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="../resources/index.html">Resources and Crews</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="../resources/index.html#resource-details">Resource details</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../resources/index.html#live-tracking-by-zone">Live tracking by zone</a></li>
@@ -316,6 +325,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../administration/index.html#project-settings">Project Settings</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../administration/index.html#device-management">Device Management</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../administration/index.html#user-management">User Management</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../administration/index.html#forms">Forms</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../administration/index.html#recommendations-and-videos">Recommendations and videos</a></li>
 </ul>
 </li>
@@ -358,7 +368,7 @@
 <p class="page-eyebrow"><span>Safety and Alerts</span><span class="page-updated">Updated 14 Dec 2026</span></p>
 <section id="safety-and-alerts">
 <h1>Safety and Alerts<a class="headerlink" href="#safety-and-alerts" title="Link to this heading">¶</a></h1>
-<p>SMART raises an alert when someone enters a zone they should stay out of, presses the SOS button on their device, a zone gets too crowded, or a tracking device is unplugged from a machine. It tells the right people straight away by email and SMS, and keeps a record of each alert until someone resolves it.</p>
+<p>SMART raises an alert when someone enters a zone they should stay out of, presses the SOS button on their device, reports a hazard in the mobile app, a zone gets too crowded, or a tracking device is unplugged from a machine. It tells the right people straight away by email and SMS, and keeps a record of each alert until someone resolves it.</p>
 <p>Select <strong>Alert</strong> in the navigation panel to open the alerts. <strong>Workflows</strong> shows alerts as they happen and <strong>Management</strong> holds the alert set-up.</p>
 <section id="how-alerts-work">
 <h2>How alerts work<a class="headerlink" href="#how-alerts-work" title="Link to this heading">¶</a></h2>
@@ -409,9 +419,16 @@
 <tr class="row-odd"><td><p><strong>Congestion</strong></p></td>
 <td><p>More people are in a zone than the limit you set</p></td>
 </tr>
+<tr class="row-even"><td><p><strong>Hazard report</strong></p></td>
+<td><p>Someone submits a hazard report in the <a class="reference internal" href="../mobile/index.html"><span class="std std-doc">mobile app</span></a> inside the rule’s zones</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Hazard proximity</strong></p></td>
+<td><p>A tracked resource comes within a set distance of an open hazard report</p></td>
+</tr>
 </tbody>
 </table>
 </div>
+<p>Forms your project has set up to raise alerts also appear as events, under their own alert type. See <a class="reference internal" href="../administration/index.html#forms"><span class="std std-ref">Forms</span></a>.</p>
 </section>
 </section>
 <section id="alert-management">
@@ -470,7 +487,10 @@
 <tr class="row-even"><td><p><strong>Maximum personnel occupancy</strong></p></td>
 <td><p>For <strong>Congestion</strong>: the number of people a zone can hold before SMART alerts.</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Notify when a comment is added</strong> and <strong>Notify when the alert status changes</strong></p></td>
+<tr class="row-odd"><td><p><strong>Hazard proximity radius (metres)</strong></p></td>
+<td><p>For <strong>Hazard proximity</strong>: how close a resource must come to a hazard to raise an alert. This is an advisory warning based on the resource’s recorded position.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Notify when a comment is added</strong> and <strong>Notify when the alert status changes</strong></p></td>
 <td><p>Also tell the rule’s people when someone updates an alert.</p></td>
 </tr>
 </tbody>
@@ -561,6 +581,7 @@
 <li><p>Select <strong>Show on map</strong> to see where it happened.</p></li>
 <li><p>When it is dealt with, select <strong>Resolve</strong>.</p></li>
 </ol>
+<p>For a hazard report, the details show the report number. Resolving a hazard report closes the hazard, which stops any <strong>Hazard proximity</strong> alerts for it. A <strong>Hazard proximity</strong> alert can only be resolved once the resource has moved away.</p>
 <p><strong>Activity</strong> lists everything that happened to the alert: notifications sent, status changes and comments, with who made them. Select <strong>Notified</strong> to see each person who was sent an email or SMS, and whether it was delivered. A resolved alert is locked and shows its <strong>Outcome</strong>.</p>
 </section>
 </section>
@@ -581,12 +602,12 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="../resources/index.html">
+          <a class="next-page" href="../mobile/index.html">
               <div class="page-info">
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Resources and Crews</div>
+                <div class="title">Mobile App</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
@@ -665,6 +686,6 @@
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
-    <script src="../_static/smart.js?v=e59f8282"></script>
+    <script src="../_static/smart.js?v=83a6c868"></script>
     </body>
 </html>
