@@ -422,3 +422,6 @@ article[role="main"] .smart-help-strip a:hover { border-color: var(--color-brand
   background: var(--color-background-primary); color: var(--color-foreground-primary); font: inherit; }
 .deletion-request button { justify-self: start; padding: 10px 16px; border: 0; border-radius: 6px; cursor: pointer;
   background: var(--color-brand-content); color: #fff; font: inherit; font-weight: 600; }
+
+/* Only show a scrollbar on the "On this page" list when it is too long to fit (the theme forced one, so dead arrows showed) */
+.toc-scroll { overflow-y: auto; }
