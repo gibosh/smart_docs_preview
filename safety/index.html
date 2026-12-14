@@ -439,6 +439,12 @@
 <li><p><strong>Zones:</strong> see which rules cover each zone and who they notify.</p></li>
 <li><p><strong>People:</strong> select a person to see and change the rules they are on.</p></li>
 </ul>
+<p>In the <strong>Rules</strong> view, the list on the left shows each rule with its events, zone and people counts and its active times. Use <strong>Search rules</strong> to find one, or the filter button to show <strong>All Rules</strong>, <strong>Rules with Exclusions</strong> or <strong>Rules Restricting All</strong>. Each rule shows its status:</p>
+<ul class="simple">
+<li><p><strong>Active:</strong> the rule is on and has zones and people.</p></li>
+<li><p><strong>Inactive:</strong> the rule is switched off.</p></li>
+<li><p><strong>Needs zones</strong>, <strong>Needs people</strong> or <strong>Needs zones and people:</strong> the rule can’t alert anyone until you add what is missing, even if its switch is on.</p></li>
+</ul>
 <figure class="align-default" id="id1">
 <img alt="Alert Management" src="../_images/safety-alert-management.jpg" />
 <figcaption>
@@ -454,7 +460,7 @@
 <li><p><strong>Who is notified.</strong> Add the people to notify and choose <strong>First responder</strong> or <strong>Email only</strong> for each. To add someone new, select <strong>New contact</strong>. Select <strong>Next: review</strong>.</p></li>
 <li><p><strong>Review and turn on.</strong> Check the rule and select <strong>Save and turn on</strong>.</p></li>
 </ol>
-<p>You can stop at any step with <strong>Save and finish later</strong>. A rule without zones or people can be saved, but stays off until it has both.</p>
+<p>You can stop at any step with <strong>Save and finish later</strong>. A rule without zones or people can be saved, but it can’t alert anyone until it has both.</p>
 <figure class="align-default" id="id2">
 <img alt="Setting up a new alert rule" src="../_images/safety-create-alert-rule.png" />
 <figcaption>
@@ -502,11 +508,12 @@
 <h3>Changing a rule<a class="headerlink" href="#changing-a-rule" title="Link to this heading">¶</a></h3>
 <p>With <strong>View by</strong> set to <strong>Rules</strong>, select a rule. The panel beside the list shows:</p>
 <ul class="simple">
-<li><p>the switch that turns the rule on or off, its dates and who <strong>Can enter freely</strong>;</p></li>
+<li><p>the switch that turns the rule on or off, and <strong>Edit rule</strong>;</p></li>
+<li><p><strong>Triggered by</strong>, <strong>Active</strong> and <strong>Dates</strong>: the rule’s events, its times and the dates it runs, plus who <strong>Can enter freely</strong> if the rule allows any roles;</p></li>
 <li><p><strong>Where it applies</strong>: select <strong>Add zones</strong> to add more, or the remove button beside a zone;</p></li>
 <li><p><strong>Who is notified</strong>: select <strong>Add people</strong>, change each person’s role, or remove them.</p></li>
 </ul>
-<p>Removing the last zone or the last person turns the rule off. To change the rule’s events or schedule, select <strong>Edit rule</strong> in the rule’s menu. <strong>Archive rule</strong> turns the rule off and removes it from its zones.</p>
+<p>Removing the last zone or the last person turns the rule off. To change the rule’s events or schedule, select <strong>Edit rule</strong>. <strong>Archive rule</strong>, from the rule’s row in the list, turns the rule off and removes it from its zones.</p>
 <p>You can also add a zone to a rule from the <strong>Exclusion zones</strong> table: right-click the zone and choose <strong>Assign to Alert Rule</strong>.</p>
 </section>
 <section id="people">
